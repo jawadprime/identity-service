@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "IdentityService.Application": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
